@@ -1,0 +1,10 @@
+
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://share.gemini.google/1HAPskXQbaXb",
+      "permanent": false
+    }
+  ]
+}
